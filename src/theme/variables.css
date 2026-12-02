@@ -1,0 +1,102 @@
+/* Paleta de noche (por defecto) */
+:root {
+  color-scheme: dark;
+  --ion-color-primary: #7aa2ff;
+  --ion-color-primary-rgb: 122, 162, 255;
+  --ion-color-primary-contrast: #0b1226;
+  --ion-color-primary-contrast-rgb: 11, 18, 38;
+  --ion-color-primary-shade: #6b8ee0;
+  --ion-color-primary-tint: #88abff;
+
+  --ion-color-secondary: #ffc83c;
+  --ion-color-secondary-rgb: 255, 200, 60;
+  --ion-color-secondary-contrast: #0b1226;
+  --ion-color-secondary-contrast-rgb: 11, 18, 38;
+  --ion-color-secondary-shade: #e0b035;
+  --ion-color-secondary-tint: #ffce50;
+
+  --ion-background-color: #0b1226;
+  --ion-background-color-rgb: 11, 18, 38;
+  --ion-text-color: #e8ecf8;
+  --ion-text-color-rgb: 232, 236, 248;
+
+  --ion-toolbar-background: #121a30;
+  --ion-toolbar-color: #e8ecf8;
+  --ion-item-background: #121a30;
+  --ion-card-background: #121a30;
+
+  --ion-color-step-50: #121a30;
+  --ion-color-step-100: #19213a;
+  --ion-color-step-150: #202943;
+  --ion-color-step-200: #28314d;
+  --ion-color-step-250: #303a56;
+  --ion-color-step-300: #394360;
+  --ion-color-step-350: #424d69;
+  --ion-color-step-400: #4c5773;
+  --ion-color-step-450: #56627d;
+  --ion-color-step-500: #616d88;
+  --ion-color-step-550: #6d7993;
+  --ion-color-step-600: #79849d;
+  --ion-color-step-650: #8590a8;
+  --ion-color-step-700: #929cb3;
+  --ion-color-step-750: #a0a9bd;
+  --ion-color-step-800: #aeb6c8;
+  --ion-color-step-850: #bdc3d2;
+  --ion-color-step-900: #cdd2dd;
+  --ion-color-step-950: #dde1e9;
+}
+
+/* Paleta de día (teléfono en modo claro) */
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --ion-color-primary: #2f5fd0;
+    --ion-color-primary-rgb: 47, 95, 208;
+    --ion-color-primary-contrast: #ffffff;
+    --ion-color-primary-contrast-rgb: 255, 255, 255;
+    --ion-color-primary-shade: #2954b7;
+    --ion-color-primary-tint: #4470d5;
+
+    --ion-color-secondary: #d99a00;
+    --ion-color-secondary-rgb: 217, 154, 0;
+    --ion-color-secondary-contrast: #ffffff;
+    --ion-color-secondary-contrast-rgb: 255, 255, 255;
+    --ion-color-secondary-shade: #bf8800;
+    --ion-color-secondary-tint: #dda51a;
+
+    --ion-background-color: #f4f7fc;
+    --ion-background-color-rgb: 244, 247, 252;
+    --ion-text-color: #1b2540;
+    --ion-text-color-rgb: 27, 37, 64;
+
+    --ion-toolbar-background: #e4eaf6;
+    --ion-toolbar-color: #1b2540;
+    --ion-item-background: #ffffff;
+    --ion-card-background: #ffffff;
+
+    --ion-color-step-50: #ebeef4;
+    --ion-color-step-100: #e0e4ec;
+    --ion-color-step-150: #d6dae4;
+    --ion-color-step-200: #ccd1dc;
+    --ion-color-step-250: #c1c7d4;
+    --ion-color-step-300: #b7bdcc;
+    --ion-color-step-350: #adb4c4;
+    --ion-color-step-400: #a2aabb;
+    --ion-color-step-450: #98a0b3;
+    --ion-color-step-500: #8e96aa;
+    --ion-color-step-550: #838ca1;
+    --ion-color-step-600: #798298;
+    --ion-color-step-650: #6f798f;
+    --ion-color-step-700: #646f86;
+    --ion-color-step-750: #5a657d;
+    --ion-color-step-800: #4f5b74;
+    --ion-color-step-850: #45516b;
+    --ion-color-step-900: #3a4662;
+    --ion-color-step-950: #303c59;
+  }
+}
+
+/* Fondo con degradado de cielo */
+ion-content {
+  --background: linear-gradient(180deg, var(--ion-background-color) 0%, var(--ion-color-step-50) 100%);
+}
